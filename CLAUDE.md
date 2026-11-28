@@ -4,8 +4,8 @@
 A small Jupyter notebook for meteor-scatter (MS) planning. For a transmitter, a receiver, a meteor shower radiant and a time, it asks where meteor trails from that radiant can give a specular echo, and shows how that changes through the day. Early prototype, not validated. Audience: people who run MS stations. Code is in `meteor_core.py`, `meteor_detect.py`, `meteor_form.py`, `meteor_polar.py`; the notebook is `meteor_detect_demo.ipynb`.
 
 **Lead**: Jesse T. McMahan
-**Collaborators**: none
-**HamSCI Working Group**: none
+**Collaborators**: Nathaniel Frissell (W2NAF), Rob Suggs (NN4NT), Robert Hipple
+**HamSCI Working Group**: Meteor Scatter
 **Institution**: none: this is a volunteer project
 **Funder**: unfunded
 **Project period**: 2026 (ongoing)
