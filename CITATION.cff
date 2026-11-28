@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+authors:
+- family-names: "McMahan"
+  given-names: "Jesse T."
+  orcid: "https://orcid.org/0000-0002-0990-3631"
+title: "Meteor trail geometry: can a radiant give a specular echo?"
+version: 0.1.0
+doi: "[DOI to be assigned]"
+date-released: "2026-11-27"
+url: "https://github.com/jtm5/ms-trail-geometry"
+license: MIT
+keywords:
+  - HamSCI
+  - amateur radio
+  - space weather
+  - ionosphere
+  - citizen science

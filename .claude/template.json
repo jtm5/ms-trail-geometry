@@ -1,0 +1,9 @@
+{
+  "role": "project",
+  "upstream": "HamSCI/ai_project_template",
+  "upstream_branch": "main",
+  "synced_commit": "aa06402b436a26953a8282654371d45e9750acc6",
+  "synced_on": "2026-11-27",
+  "customized": ["CLAUDE.md", ".claude/rules/ai-governance.md", "ai/ai_usage_log.md", "CITATION.cff"],
+  "not_adopted": ["README.md", "LICENSE", "docs/GETTING_STARTED.md"]
+}
