@@ -43,5 +43,5 @@ command produces this format and appends it in the right order.
 - **Session Purpose**: Follow-up to the template adoption. Reviewed the repo after moving it to the correctly spelled folder, rebuilt the venv and Jupyter kernel, and reviewed the owner's fixes to the AI log, CITATION.cff and CLAUDE.md.
 - **Sections/Files Affected**: `ai/ai_usage_log.md` (owner's fixes: closed the HTML comment, filled in the git hash), `CITATION.cff` (owner added ORCID), `CLAUDE.md` (owner filled in collaborators and working group). No code or notebook changes; notebook save-noise was discarded.
 - **Nature of Contribution**: Analysis and review. The file edits in this commit were written by the owner; Claude found the log issues, rebuilt the venv outside git, and ran the checks.
-- **Human Review Status**: Reviewed and verified (by the owner), pending callsign verification.
+- **Human Review Status**: Reviewed and verified (by the owner), includingok callsign verification.
 - **Git Hash**: 7f04720 (PR jtm5/ms-trail-geometry#1)
