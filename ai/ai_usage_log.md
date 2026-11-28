@@ -44,4 +44,4 @@ command produces this format and appends it in the right order.
 - **Sections/Files Affected**: `ai/ai_usage_log.md` (owner's fixes: closed the HTML comment, filled in the git hash), `CITATION.cff` (owner added ORCID), `CLAUDE.md` (owner filled in collaborators and working group). No code or notebook changes; notebook save-noise was discarded.
 - **Nature of Contribution**: Analysis and review. The file edits in this commit were written by the owner; Claude found the log issues, rebuilt the venv outside git, and ran the checks.
 - **Human Review Status**: Reviewed and verified (by the owner), pending callsign verification.
-- **Git Hash**: [fill in after committing]
+- **Git Hash**: 7f04720 (PR jtm5/ms-trail-geometry#1)
