@@ -52,4 +52,4 @@ command produces this format and appends it in the right order.
 - **Sections/Files Affected**: `meteor_detect_demo.ipynb` (Step 6c introduction cell only)
 - **Nature of Contribution**: Edit (draft wording of the disclaimer, from the owner's description)
 - **Human Review Status**: Pending review
-- **Git Hash**: [fill in after committing]
+- **Git Hash**: 40b3ed2 (PR jtm5/ms-trail-geometry#2)
