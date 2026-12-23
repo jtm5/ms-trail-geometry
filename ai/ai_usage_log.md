@@ -45,3 +45,11 @@ command produces this format and appends it in the right order.
 - **Nature of Contribution**: Analysis and review. The file edits in this commit were written by the owner; Claude found the log issues, rebuilt the venv outside git, and ran the checks.
 - **Human Review Status**: Reviewed and verified (by the owner), includingok callsign verification.
 - **Git Hash**: 7f04720 (PR jtm5/ms-trail-geometry#1)
+
+## [2026-12-22 19:37 EST]
+- **Tool**: Claude (Anthropic), claude-sonnet-5-5
+- **Session Purpose**: Add a disclaimer to the Step 6c (polarization and trail aspect) introduction of the notebook, at the owner's direction: daytime Faraday rotation makes modelling polarization effects false precision. Code left unchanged.
+- **Sections/Files Affected**: `meteor_detect_demo.ipynb` (Step 6c introduction cell only)
+- **Nature of Contribution**: Edit (draft wording of the disclaimer, from the owner's description)
+- **Human Review Status**: Pending review
+- **Git Hash**: 40b3ed2 (PR jtm5/ms-trail-geometry#2)
